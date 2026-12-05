@@ -1,0 +1,5 @@
+# Cán bộ bảo vệ dữ liệu tại Hồng Kông (Hong Kong, SAR)
+Nguồn: https://www.dlapiperdataprotection.com/?t=data-protection-officers&c=HK
+Bản dịch từ: L2-data-protection-officers.md
+
+Hiện nay, pháp luật Hồng Kông không yêu cầu bên sử dụng dữ liệu (data user) phải bổ nhiệm cán bộ bảo vệ dữ liệu (data protection officer). Tuy nhiên, Văn phòng Ủy viên Quyền riêng tư về Dữ liệu Cá nhân (Office of the Privacy Commissioner for Personal Data – PCPD) đã ban hành hướng dẫn thực hành tốt nhất vào tháng 2/2014 (được sửa đổi thêm vào tháng 3/2019) nhằm khuyến khích xây dựng chương trình quản lý quyền riêng tư (privacy management program) và khuyến khích các bên sử dụng dữ liệu bổ nhiệm hoặc chỉ định một người chịu trách nhiệm giám sát việc tuân thủ Pháp lệnh Dữ liệu Cá nhân (Quyền riêng tư) (Personal Data (Privacy) Ordinance) (Cap. 486) (Ordinance) của bên sử dụng dữ liệu. Không có yêu cầu cụ thể nào về việc công dân hoặc cư dân Hồng Kông phải giữ vai trò này. Không có biện pháp thực thi hoặc chế tài cụ thể nào nếu công ty không bổ nhiệm cán bộ bảo vệ dữ liệu.

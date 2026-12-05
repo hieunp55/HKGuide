@@ -1,0 +1,55 @@
+# Phụ lục A: Thuật ngữ (Glossary)
+
+- **Address Space Layout Randomization** (ASLR) - Kỹ thuật làm cho việc khai thác các lỗi hỏng bộ nhớ (memory corruption) khó khăn hơn.
+- **Allow list** (danh sách cho phép) - Danh sách dữ liệu hoặc thao tác được phép, ví dụ danh sách các ký tự được phép khi kiểm tra đầu vào.
+- **Application Security** (An toàn ứng dụng) - An toàn ở cấp ứng dụng tập trung vào việc phân tích các thành phần cấu thành tầng ứng dụng của Mô hình tham chiếu Kết nối các Hệ thống Mở (OSI Model), thay vì tập trung vào, chẳng hạn, hệ điều hành bên dưới hoặc các mạng được kết nối.
+- **Application Security Verification** (Xác minh an toàn ứng dụng) - Việc đánh giá kỹ thuật một ứng dụng theo OWASP ASVS.
+- **Application Security Verification Report** (Báo cáo xác minh an toàn ứng dụng) - Báo cáo ghi lại các kết quả tổng thể và phân tích hỗ trợ do đơn vị xác minh (verifier) tạo ra cho một ứng dụng cụ thể.
+- **Authentication** (Xác thực) - Việc xác minh danh tính mà người dùng ứng dụng tuyên bố.
+- **Automated Verification** (Xác minh tự động) - Việc sử dụng các công cụ tự động (công cụ phân tích động, công cụ phân tích tĩnh, hoặc cả hai) dùng chữ ký lỗ hổng để tìm vấn đề.
+- **Black box testing** (Kiểm thử hộp đen) - Phương pháp kiểm thử phần mềm xem xét chức năng của ứng dụng mà không nhìn vào cấu trúc hay cách hoạt động bên trong.
+- **Component** (Thành phần) - Một đơn vị mã độc lập, cùng các giao diện đĩa và mạng liên quan, giao tiếp với các thành phần khác.
+- **Cross-Site Scripting** (XSS) - Lỗ hổng bảo mật thường gặp trong các ứng dụng web, cho phép chèn các script phía client vào nội dung.
+- **Cryptographic module** (Mô-đun mật mã) - Phần cứng, phần mềm và/hoặc phần sụn (firmware) triển khai các thuật toán mật mã và/hoặc sinh khóa mật mã.
+- **Common Weakness Enumeration** (CWE) - Danh sách các điểm yếu an toàn phần mềm phổ biến do cộng đồng xây dựng. Nó đóng vai trò ngôn ngữ chung, thước đo cho các công cụ bảo mật phần mềm, và là nền tảng cho các nỗ lực nhận diện, giảm thiểu và ngăn ngừa điểm yếu.
+- **Design Verification** (Xác minh thiết kế) - Việc đánh giá kỹ thuật kiến trúc an toàn của một ứng dụng.
+- **Dynamic Application Security Testing** (DAST) - Các công nghệ được thiết kế để phát hiện những điều kiện cho thấy lỗ hổng bảo mật trong ứng dụng ở trạng thái đang chạy.
+- **Dynamic Verification** (Xác minh động) - Việc sử dụng các công cụ tự động dùng chữ ký lỗ hổng để tìm vấn đề trong quá trình ứng dụng thực thi.
+- **Fast IDentity Online** (FIDO) - Tập hợp các tiêu chuẩn xác thực cho phép sử dụng nhiều phương thức xác thực khác nhau, gồm sinh trắc học, Trusted Platform Module (TPM), token bảo mật USB, v.v.
+- **Globally Unique Identifier** (GUID) - Số tham chiếu duy nhất được dùng làm định danh trong phần mềm.
+- **Hyper Text Transfer Protocol** (HTTPS) - Giao thức tầng ứng dụng cho các hệ thống thông tin siêu phương tiện (hypermedia) phân tán, cộng tác. Đây là nền tảng của truyền dữ liệu trên World Wide Web.
+- **Hardcoded keys** (Khóa mã hóa cứng) - Các khóa mật mã được lưu trên hệ thống tệp, dù trong mã, chú thích hay tệp.
+- **Hardware Security Module** (HSM) - Thành phần phần cứng có khả năng lưu trữ khóa mật mã và các bí mật khác một cách được bảo vệ.
+- **Hibernate Query Language** (HQL) - Ngôn ngữ truy vấn có hình thức tương tự SQL, được thư viện ORM Hibernate sử dụng.
+- **Input Validation** (Kiểm tra đầu vào) - Việc chuẩn hóa (canonicalization) và kiểm tra đầu vào không tin cậy của người dùng.
+- **Malicious Code** (Mã độc hại) - Mã được đưa vào ứng dụng trong quá trình phát triển mà chủ sở hữu ứng dụng không hay biết, nhằm vượt qua chính sách an toàn dự định của ứng dụng. Không giống với malware như virus hay sâu (worm)!
+- **Malware** (Phần mềm độc hại) - Mã thực thi được đưa vào ứng dụng trong thời gian chạy mà người dùng hoặc quản trị viên ứng dụng không hay biết.
+- **Open Web Application Security Project** (OWASP) - Open Web Application Security Project (OWASP) là một cộng đồng mở, miễn phí trên toàn thế giới, tập trung vào việc cải thiện an toàn của phần mềm ứng dụng. Sứ mệnh của chúng tôi là làm cho an toàn ứng dụng trở nên "nhìn thấy được", để các cá nhân và tổ chức có thể đưa ra quyết định sáng suốt về rủi ro an toàn ứng dụng. Xem: https://www.owasp.org/
+- **One-time Password** (OTP) - Mật khẩu được sinh duy nhất để dùng cho một lần.
+- **Object-relational Mapping** (ORM) - Hệ thống cho phép một cơ sở dữ liệu quan hệ/dạng bảng được tham chiếu và truy vấn trong chương trình ứng dụng thông qua một mô hình đối tượng tương thích với ứng dụng.
+- **Password-Based Key Derivation Function 2** (PBKDF2) - Thuật toán một chiều đặc biệt dùng để tạo khóa mật mã mạnh từ một văn bản đầu vào (như mật khẩu) và một giá trị salt ngẫu nhiên bổ sung, nhờ đó có thể làm cho việc dò mật khẩu ngoại tuyến khó hơn nếu lưu giá trị kết quả thay vì mật khẩu gốc.
+- **Personally Identifiable Information** (PII) - là thông tin có thể dùng riêng lẻ hoặc kết hợp với thông tin khác để nhận dạng, liên hệ hoặc định vị một cá nhân, hoặc để nhận dạng một cá nhân trong ngữ cảnh.
+- **Position-independent executable** (PIE) - Một khối mã máy mà khi được đặt ở một vị trí bất kỳ trong bộ nhớ chính vẫn thực thi đúng bất kể địa chỉ tuyệt đối của nó.
+- **Public Key Infrastructure** (PKI) - Cơ chế gắn khóa công khai với danh tính tương ứng của các thực thể. Việc gắn kết được thiết lập thông qua quá trình đăng ký và cấp chứng chỉ tại và bởi một tổ chức cấp chứng chỉ (CA).
+- **Public Switched Telephone Network** (PSTN) - Mạng điện thoại truyền thống, bao gồm cả điện thoại cố định và điện thoại di động.
+- **Relying Party** (RP) - Thường là ứng dụng dựa vào việc người dùng đã xác thực với một nhà cung cấp xác thực riêng biệt. Ứng dụng dựa vào một loại token hoặc một tập hợp các khẳng định (assertion) có chữ ký do nhà cung cấp xác thực đó cung cấp để tin rằng người dùng đúng là người họ tự nhận.
+- **Static application security testing** (SAST) - Tập hợp các công nghệ được thiết kế để phân tích mã nguồn, byte code và tệp nhị phân của ứng dụng nhằm tìm các điều kiện lập trình và thiết kế cho thấy lỗ hổng bảo mật. Các giải pháp SAST phân tích ứng dụng từ "bên trong ra ngoài" ở trạng thái không chạy.
+- **Software development lifecycle** (SDLC) - Quy trình từng bước phát triển phần mềm, đi từ các yêu cầu ban đầu đến triển khai và bảo trì.
+- **Security Architecture** (Kiến trúc an toàn) - Sự trừu tượng hóa thiết kế của ứng dụng, xác định và mô tả nơi nào và bằng cách nào các biện pháp kiểm soát an toàn được sử dụng, đồng thời xác định và mô tả vị trí và mức độ nhạy cảm của cả dữ liệu người dùng và dữ liệu ứng dụng.
+- **Security Configuration** (Cấu hình an toàn) - Cấu hình thời gian chạy của ứng dụng ảnh hưởng đến cách các biện pháp kiểm soát an toàn được sử dụng.
+- **Security Control** (Biện pháp kiểm soát an toàn) - Chức năng hoặc thành phần thực hiện một kiểm tra an toàn (ví dụ: kiểm tra kiểm soát truy cập) hoặc khi được gọi sẽ tạo ra một tác động an toàn (ví dụ: sinh bản ghi kiểm toán).
+- **Server-side Request Forgery** (SSRF) - Cuộc tấn công lạm dụng chức năng trên máy chủ để đọc hoặc cập nhật các tài nguyên nội bộ bằng cách cung cấp hoặc sửa đổi một URL mà mã chạy trên máy chủ sẽ đọc hoặc gửi dữ liệu tới.
+- **Single Sign-on Authentication** (SSO) - Xảy ra khi người dùng đăng nhập vào một ứng dụng và sau đó được tự động đăng nhập vào các ứng dụng khác mà không phải xác thực lại. Ví dụ, khi bạn đăng nhập Google, khi truy cập các dịch vụ khác của Google như YouTube, Google Docs và Gmail, bạn sẽ được tự động đăng nhập.
+- **SQL Injection** (SQLi) - Kỹ thuật chèn mã dùng để tấn công các ứng dụng hướng dữ liệu, trong đó các câu lệnh SQL độc hại được chèn vào một điểm nhập.
+- **SVG** - Scalable Vector Graphics
+- **Time-based OTP** - Phương pháp sinh OTP trong đó thời gian hiện tại là một phần của thuật toán sinh mật khẩu.
+- **Threat Modeling** (Mô hình hóa mối đe dọa) - Kỹ thuật gồm việc xây dựng các kiến trúc an toàn ngày càng được tinh chỉnh để xác định các tác nhân đe dọa, vùng an toàn, biện pháp kiểm soát an toàn, và các tài sản kỹ thuật cùng kinh doanh quan trọng.
+- **Transport Layer Security** (TLS) - Các giao thức mật mã cung cấp an toàn truyền thông qua kết nối mạng.
+- **Trusted Platform Module** (TPM) - Một loại HSM thường được gắn vào một thành phần phần cứng lớn hơn như bo mạch chủ và đóng vai trò "gốc tin cậy" (root of trust) cho hệ thống đó.
+- **Two-factor authentication** (2FA) - Bổ sung một cấp xác thực thứ hai cho việc đăng nhập tài khoản.
+- **Universal 2nd Factor** (U2F) - Một trong những tiêu chuẩn do FIDO tạo ra riêng cho việc cho phép dùng khóa bảo mật USB hoặc NFC làm yếu tố xác thực thứ hai.
+- **URI/URL/URL fragments** - Uniform Resource Identifier là chuỗi ký tự dùng để xác định một tên hoặc một tài nguyên web. Uniform Resource Locator thường được dùng làm tham chiếu đến một tài nguyên.
+- **Verifier** (Đơn vị xác minh) - Người hoặc nhóm rà soát một ứng dụng theo các yêu cầu của OWASP ASVS.
+- **What You See Is What You Get** (WYSIWYG) - Loại trình soạn thảo nội dung phong phú hiển thị nội dung thực tế sẽ trông như thế nào khi được kết xuất, thay vì hiển thị mã điều khiển việc kết xuất.
+- **X.509 Certificate** (Chứng chỉ X.509) - Chứng chỉ X.509 là chứng chỉ số dùng tiêu chuẩn hạ tầng khóa công khai (PKI) X.509 quốc tế được chấp nhận rộng rãi để xác minh rằng một khóa công khai thuộc về danh tính người dùng, máy tính hoặc dịch vụ có trong chứng chỉ.
+- **XML eXternal Entity** (XXE) - Một loại thực thể XML có thể truy cập nội dung cục bộ hoặc từ xa thông qua một định danh hệ thống được khai báo. Điều này có thể dẫn đến nhiều cuộc tấn công injection khác nhau.

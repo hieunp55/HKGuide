@@ -1,0 +1,15 @@
+# Chuyển giao dữ liệu cá nhân tại Hồng Kông (Transfer of personal data in Hong Kong, SAR)
+
+Nguồn: https://www.dlapiperdataprotection.com/?t=transfer&c=HK
+Bản dịch từ: L2-transfer.md
+
+Bên sử dụng dữ liệu (data user) không được chuyển dữ liệu cá nhân cho bên thứ ba (bao gồm cả các công ty liên kết) trừ khi chủ thể dữ liệu (data subject) đã được thông báo các nội dung sau vào hoặc trước thời điểm dữ liệu cá nhân của họ được thu thập:
+
+- dữ liệu cá nhân của họ có thể được chuyển giao; và
+- các nhóm đối tượng mà dữ liệu có thể được chuyển giao cho.
+
+Hiện nay chưa có hạn chế nào đối với việc chuyển dữ liệu cá nhân ra bên ngoài Hồng Kông, vì các hạn chế về chuyển giao xuyên biên giới quy định tại điều 33 (section 33) của Pháp lệnh (Personal Data (Privacy) Ordinance, Cap. 486, sau đây gọi là "Pháp lệnh" / Ordinance) đã bị hoãn và chưa có hiệu lực. Một đề xuất triển khai điều 33 (có thể kèm sửa đổi) đã được trình lên Chính quyền Hồng Kông năm 2015, nhưng quá trình này đã bị trì hoãn. Đáng chú ý, các hạn chế này không được đưa vào Tài liệu tham vấn tháng 1/2020 (January 2020 Consultation Paper) và cũng không được nhắc đến trong Báo cáo của PCPD (Văn phòng Ủy viên Bảo vệ Dữ liệu Cá nhân, Office of the Privacy Commissioner for Personal Data) công bố tháng 2/2023 hay trong Bản tóm tắt cuộc họp của Ban Công vụ Hiến pháp (Panel Meeting Summary) công bố tháng 2/2024. Nếu các hạn chế này có hiệu lực theo đúng dự thảo hiện nay, chúng sẽ tác động đáng kể đến các thỏa thuận thuê ngoài, thỏa thuận chia sẻ dữ liệu nội bộ tập đoàn, việc tuân thủ nghĩa vụ báo cáo ở nước ngoài và các hoạt động khác có liên quan đến chuyển dữ liệu xuyên biên giới.
+
+Tuy nhiên, hướng dẫn thực hành tốt nhất không mang tính ràng buộc do PCPD ban hành khuyến khích tuân thủ các hạn chế chuyển giao xuyên biên giới tại điều 33 của Pháp lệnh. Điều khoản này cấm chuyển dữ liệu cá nhân ra ngoài Hồng Kông trừ khi đáp ứng một số điều kiện nhất định (bao gồm: danh sách trắng các khu vực tài phán; sự đồng ý riêng biệt và tự nguyện của chủ thể dữ liệu; và một thỏa thuận chuyển giao dữ liệu có hiệu lực thi hành, trong đó PCPD cung cấp các điều khoản mẫu đề xuất). Trên thực tế, hầu hết bên sử dụng dữ liệu sẽ ký thỏa thuận chuyển giao dữ liệu bằng cách đưa các điều khoản hợp đồng mẫu được khuyến nghị cho việc chuyển dữ liệu cá nhân xuyên biên giới do PCPD ban hành (RMCs) vào hợp đồng với bên nhận ở nước ngoài trước khi thực hiện bất kỳ hoạt động chuyển giao ra nước ngoài nào.
+
+Ngày 13/12/2023, Hợp đồng mẫu về luồng thông tin cá nhân xuyên biên giới trong Vùng Vịnh Lớn Quảng Đông – Hồng Kông – Macao (Đại lục, Hồng Kông) (GBA) (GBA Standard Contract) cùng hướng dẫn thực hiện đã được công bố nhằm thúc đẩy luồng dữ liệu cá nhân xuyên biên giới an toàn và có trật tự trong GBA. Việc áp dụng GBA Standard Contract mang tính tự nguyện. PCPD đã công bố hướng dẫn vào tháng 12/2023 để giúp các tổ chức tại Hồng Kông hiểu phạm vi áp dụng của GBA Standard Contract và mối quan hệ của nó với RMCs. Ban đầu hợp đồng này tập trung vào một số ngành trọng điểm, nhưng từ tháng 11/2024 trở đi, GBA Standard Contract đã được mở rộng cho tất cả các ngành.
